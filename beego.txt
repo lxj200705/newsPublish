@@ -1,0 +1,29 @@
+Beego框架
+beego的运行流程
+MVC架构
+ Model 作用:操作数据
+ View
+ Controller 
+ORM：建表语句 注册s数据库  defalut 有且只能有一个default，数据库驱动，链接字符串用户名：密码@tcp(127.0.0.1:3306)\数据库名称?链接参数
+             注册表 new(User)......
+             生成表 defalut,false,true
+     简单查询：read，insert，update，delete 
+     高级查询：All
+              One
+              Limit(pageSize,start)
+              Count
+              Filter(过滤条件，值)
+              Distinct() 去重
+              OrderBy()
+              RelatedSel() 多表查询
+     表属性设置：pk
+                auto
+                unique
+                default
+                size
+                rel(fk) reverse(many) 一对多
+                rel(m2m) reverse(many) 多对多
+                null
+                auto_now_add 
+                auto_now 
+额外的内容
